@@ -443,20 +443,20 @@ a_e - cake / kite / home
 */
 const BOSSY_E = [
     {
-        img: "",
-        text: "",
+        img: "game",
+        text: "g_m_",
         opt: ["", "", ""],
         answer: ""
     },
     {
-        img: "",
-        text: "",
+        img: "blame",
+        text: "bl_m_",
         opt: ["", "", ""],
         answer: ""
     },
     {
-        img: "",
-        text: "",
+        img: "tame",
+        text: "t_m_",
         opt: ["", "", ""],
         answer: ""
     }
