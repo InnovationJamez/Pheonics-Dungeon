@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pheonics Test</title>
+</head>
+
+<body>
+
+
+    <img style="height: 20vh;" id="img" src="" alt="">
+    <p id="text"></p>
+
+    <button id="one"></button>
+    <button id="two"></button>
+    <button id="three"></button>
+
+    <script src="../js/puzzle.js"></script>
+    <script>
+
+        const QUEST = BASIC.concat(VC_AI).concat(VC_EE).concat(VC_EA).concat(VC_OA).concat(VC_OO);
+
+        let text = document.querySelector("#text");
+        let img = document.querySelector("#img");
+        let one = document.querySelector("#one");
+        let two = document.querySelector("#two");
+        let three = document.querySelector("#three");
+
+
+        let index = 0;
+
+        one.addEventListener('click', () => {
+            checkAnswer(0);
+        });
+
+        two.addEventListener('click', () => {
+            checkAnswer(1);
+        });
+
+        three.addEventListener('click', () => {
+            checkAnswer(2);
+        });
+
+
+        function checkAnswer(numb){
+            let select = QUEST[index];
+            if(select.opt[numb] == select.answer){
+                console.log('correct');
+                index++;
+                setQuest();
+            }
+            else {
+                console.log('incorrect');
+            }
+        }
+
+        function setQuest() {
+            let select = QUEST[index];
+            select.opt.sort(()=> Math.random() - 0.5);
+
+            text.textContent = select.text;
+            img.src = `../img/pheonics/${select.img}.png`;
+            one.textContent = select.opt[0];
+            two.textContent = select.opt[1];
+            three.textContent = select.opt[2];
+        }
+
+
+        setQuest();
+
+    </script>
+</body>
+
+</html>

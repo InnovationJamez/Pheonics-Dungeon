@@ -1,0 +1,58 @@
+html, body, .create-root {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.create-root {
+    display: flex;
+    flex-direction: row;
+}
+
+.left, .right {
+    width: 50%;
+    height: 100%;
+}
+
+
+#imgPickCon {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 20%;
+}
+
+.avatar {
+    height: 150px;
+    border: 5px solid black;
+    display: block;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+}
+
+.charInput {
+    display: none;
+}
+
+.charInput:checked + label {
+    border: 5px solid green;
+}
+
+#imgOutput {
+    height: 20%;
+}
+
+#upgradeCon, #statOut {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#upgradeCon div, #statOut div {
+    width: 50%;
+    height: 10%;
+}
