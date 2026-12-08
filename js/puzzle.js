@@ -161,11 +161,6 @@ const BASIC = [
 // Vowel Digraphs
 /*
 Vowel Digraphs
-ai - train
-ea - bread
-oa - gaot
-ee - tree
-oo - moon
 */
 const VC_AI = [
     {
@@ -183,6 +178,12 @@ const VC_AI = [
     {
         img: "brain",
         text: "br__n",
+        opt: ["oo", "ee", "ai"],
+        answer: "ai"
+    },
+    {
+        img: "rainbow",
+        text: "r__nbow",
         opt: ["oo", "ee", "ai"],
         answer: "ai"
     }
@@ -284,85 +285,85 @@ ow - cow / snow
 */
 const VC_OI = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "coin",
+        text: "c__n",
+        opt: ["oi", "ow", "oy"],
+        answer: "oi"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "foil",
+        text: "f__l",
+        opt: ["oi", "ou", "oy"],
+        answer: "oi"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "spoil",
+        text: "sp__l",
+        opt: ["oi", "ow", "oy"],
+        answer: "oi"
     }
 ];
 
 const VC_OY = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "boy",
+        text: "b__",
+        opt: ["oy", "oi", "ow"],
+        answer: "oy"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "toy",
+        text: "t__",
+        opt: ["oy", "oi", "ow"],
+        answer: "oy"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "joy",
+        text: "j__",
+        opt: ["oy", "oi", "ow"],
+        answer: "oy"
     }
 ];
 
 const VC_OU = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "mouth",
+        text: "m__th",
+        opt: ["ou", "oa", "ow"],
+        answer: "ou"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "cloud",
+        text: "cl__d",
+        opt: ["ou", "oa", "ow"],
+        answer: "ou"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "shout",
+        text: "sh__t",
+        opt: ["ou", "oa", "ow"],
+        answer: "ou"
     }
 ];
 
 const VC_OW = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "snow",
+        text: "sn__",
+        opt: ["ow", "ou", "aw"],
+        answer: "ow"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "cow",
+        text: "c__",
+        opt: ["ow", "oa", "ie"],
+        answer: "ow"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "rainbow",
+        text: "rainb__",
+        opt: ["ow", "ou", "ew"],
+        answer: "ow"
     }
 ];
 
@@ -376,64 +377,70 @@ ir - bird
 
 const RC_AR = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "car",
+        text: "c__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "star",
+        text: "st__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "art",
+        text: "__t",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
+    },
+    {
+        img: "jar",
+        text: "j__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
     }
 ];
 
 const RC_ER = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "teacher",
+        text: "teach__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "sweater",
+        text: "sweat__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "water",
+        text: "wat__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     }
 ];
 
 const RC_IR = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "bird",
+        text: "b__d",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ir"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "shirt",
+        text: "sh__t",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ir"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "girl",
+        text: "g__l",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ir"
     }
 ];
 
@@ -445,20 +452,38 @@ const BOSSY_E = [
     {
         img: "game",
         text: "g_m_",
-        opt: ["", "", ""],
-        answer: ""
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
     },
     {
         img: "blame",
         text: "bl_m_",
-        opt: ["", "", ""],
-        answer: ""
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
     },
     {
         img: "tame",
         text: "t_m_",
-        opt: ["", "", ""],
-        answer: ""
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
+    },
+    {
+        img: "kite",
+        text: "k_t_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "i e"
+    },
+    {
+        img: "home",
+        text: "h_m_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
+    },
+    {
+        img: "ripe",
+        text: "r_p_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "i e"
     }
 ];
 
@@ -472,22 +497,22 @@ Enchanted Learning
 
 const LB_BL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "black",
+        text: "__ack",
+        opt: ["bl", "br", "pl"],
+        answer: "bl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "block",
+        text: "__ock",
+        opt: ["bl", "br", "pl"],
+        answer: "bl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "blanket",
+        text: "__anket",
+        opt: ["bl", "br", "pl"],
+        answer: "bl"
     }
 ];
 const LB_CL = [
@@ -601,19 +626,25 @@ Enchanted Learning
 
 const RB_BR = [
     {
-        img: "",
+        img: "brain",
         text: "",
         opt: ["", "", ""],
         answer: ""
     },
     {
-        img: "",
+        img: "broom",
         text: "",
         opt: ["", "", ""],
         answer: ""
     },
     {
-        img: "",
+        img: "bread",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    },
+    {
+        img: "umbrella",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -664,7 +695,7 @@ const RB_DR = [
 
 const RB_FR = [
     {
-        img: "",
+        img: "frog",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -840,7 +871,7 @@ const SB_SN = [
 
 const SB_SP = [
     {
-        img: "",
+        img: "spoil",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -861,7 +892,7 @@ const SB_SP = [
 
 const SB_ST = [
     {
-        img: "",
+        img: "star",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -918,6 +949,27 @@ const TB_TW = [
     },
     {
         img: "",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    },
+    {
+        img: "",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    }
+];
+
+const TB_TR = [
+    {
+        img: "tree",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    },
+    {
+        img: "train",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -1247,3 +1299,27 @@ template
 }
 
 */
+
+// names of types
+
+const TYPES = [
+    "BASIC", "AI","EE","EA","OA","OO","OI",
+    "OY","OU","OW","AR","ER","IR","BOSSY E","L BLEND BL"
+]
+
+// list of pheonics to itterate through
+const LIST = [
+    BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
+    VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
+    BOSSY_E, LB_BL
+]
+
+const getAll = () => {
+    let output = [];
+
+    LIST.forEach(obj => {
+        output = output.concat(obj);
+    });
+
+    return output;
+}

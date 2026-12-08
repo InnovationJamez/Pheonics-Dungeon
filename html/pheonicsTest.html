@@ -5,70 +5,151 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pheonics Test</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <style>
+        html,
+        body,
+        #root {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        #root {
+            display: flex;
+            flex-direction: row;
+        }
+
+        #game,
+        #control {
+            height: 100%;
+        }
+
+        #control {
+            width: 30%;
+        }
+
+        #game {
+            width: 70%;
+        }
+
+        .inner-box {
+            background-color: rgb(164, 164, 164);
+            border-radius: 20px;
+            height: 90%;
+            width: 90%;
+            margin: 5%;
+        }
+    </style>
 </head>
 
 <body>
 
+    <div id="root">
 
-    <img style="height: 20vh;" id="img" src="" alt="">
-    <p id="text"></p>
+        <div id="game">
+            <div class="inner-box">
+                <h1>Play Game</h1>
+                <img style="height: 20vh;" id="img" src="" alt="">
+                <p id="text"></p>
 
-    <button id="one"></button>
-    <button id="two"></button>
-    <button id="three"></button>
+                <div id="btnCon"></div>
+            </div>
 
+        </div>
+
+        <div id="control">
+            <div class="inner-box">
+                <h1>Select Category</h1>
+                <ol id="listCon"></ol>
+                <button>Start</button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script src="../js/voiceControl.js"></script>
     <script src="../js/puzzle.js"></script>
     <script>
 
-        const QUEST = BASIC.concat(VC_AI).concat(VC_EE).concat(VC_EA).concat(VC_OA).concat(VC_OO);
+
+        const BELL = "../sound/bell.mp3";
+        const BUZZER = "../sound/incorrect.mp3";
+
+        var bellAudio = new Audio(BELL);
+        var buzzerAudio = new Audio(BUZZER);
+
+        bellAudio.preload = 'auto';
+        buzzerAudio.preload = 'auto';
+
+        const QUEST = getAll();
 
         let text = document.querySelector("#text");
         let img = document.querySelector("#img");
-        let one = document.querySelector("#one");
-        let two = document.querySelector("#two");
-        let three = document.querySelector("#three");
-
+        let btnCon = document.querySelector("#btnCon");
 
         let index = 0;
 
-        one.addEventListener('click', () => {
-            checkAnswer(0);
-        });
-
-        two.addEventListener('click', () => {
-            checkAnswer(1);
-        });
-
-        three.addEventListener('click', () => {
-            checkAnswer(2);
-        });
-
-
-        function checkAnswer(numb){
+        function checkAnswer(numb) {
             let select = QUEST[index];
-            if(select.opt[numb] == select.answer){
-                console.log('correct');
+            if (select.opt[numb] == select.answer) {
                 index++;
                 setQuest();
+                bellAudio.currentTime = 0;
+                bellAudio.play();
+
             }
             else {
-                console.log('incorrect');
+                buzzerAudio.currentTime = 0;
+                buzzerAudio.play();
             }
         }
 
         function setQuest() {
             let select = QUEST[index];
-            select.opt.sort(()=> Math.random() - 0.5);
+            select.opt.sort(() => Math.random() - 0.5);
 
             text.textContent = select.text;
             img.src = `../img/pheonics/${select.img}.png`;
-            one.textContent = select.opt[0];
-            two.textContent = select.opt[1];
-            three.textContent = select.opt[2];
+
+            btnCon.replaceChildren();
+
+            select.opt.forEach((str, index) => {
+                let btn = document.createElement('button');
+                btn.textContent = str;
+                btnCon.appendChild(btn);
+
+                btn.addEventListener('click', () => {
+                    checkAnswer(index);
+                });
+            });
         }
 
-
         setQuest();
+
+        img.addEventListener('click', () => {
+            let select = QUEST[index];
+            speakText(select.img);
+        });
+
+        window.onload = function () {
+
+            let listCon = document.querySelector('#listCon');
+
+            LIST.forEach((obj, index) => {
+                let label = document.createElement('label');
+                let input = document.createElement('input');
+                let li = document.createElement('li');
+                label.textContent = TYPES[index]
+                input.type = "checkbox";
+                li.appendChild(label);
+                li.appendChild(input);
+                listCon.appendChild(li);
+            });
+        }
 
     </script>
 </body>
