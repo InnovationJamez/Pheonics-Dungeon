@@ -39,7 +39,17 @@
             border-radius: 20px;
             height: 90%;
             width: 90%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
             margin: 5%;
+        }
+
+        #questBox {
+            display: inline-block;
+            width: 50%;
+            height: 50%;
         }
     </style>
 </head>
@@ -50,13 +60,13 @@
 
         <div id="game">
             <div class="inner-box">
-                <h1>Play Game</h1>
-                <img style="height: 20vh;" id="img" src="" alt="">
-                <p id="text"></p>
+                <div id="questBox">
+                    <img style="height: 20vh;" id="img" src="" alt="">
+                    <p id="text"></p>
 
-                <div id="btnCon"></div>
+                    <div id="btnCon"></div>                    
+                </div>
             </div>
-
         </div>
 
         <div id="control">
