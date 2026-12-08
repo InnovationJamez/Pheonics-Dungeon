@@ -2,158 +2,158 @@ const BASIC = [
     {
         img: "apple",
         text: "_pple",
-        opt: ["a", "o", "u"],
+        opt: ["a", "o", "u", "f"],
         answer: "a"
     },
     {
         img: "bus",
         text: "_us",
-        opt: ["b", "d", "t"],
+        opt: ["b", "d", "t", "p"],
         answer: "b"
     },
     {
         img: "cat",
         text: "_at",
-        opt: ["c", "k", "e"],
+        opt: ["c", "k", "e", "r"],
         answer: "c"
     },
     {
         img: "dog",
         text: "_og",
-        opt: ["d", "b", "g"],
+        opt: ["d", "b", "g", "l"],
         answer: "d"
     },
     {
         img: "elephant",
         text: "_lephant",
-        opt: ["e", "a", "i"],
+        opt: ["e", "a", "i", "o"],
         answer: "e"
     },
     {
         img: "frog",
         text: "_rog",
-        opt: ["f", "h", "r"],
+        opt: ["f", "h", "r", "v"],
         answer: "f"
     },
     {
         img: "goat",
         text: "_oat",
-        opt: ["f", "g", "b"],
+        opt: ["f", "g", "b", "v"],
         answer: "g"
     },
     {
         img: "house",
         text: "_ouse",
-        opt: ["h", "f", "l"],
+        opt: ["h", "f", "l", "u"],
         answer: "h"
     },
     {
         img: "iguana",
         text: "_guana",
-        opt: ["i", "a", "e"],
+        opt: ["i", "a", "e", "u"],
         answer: "i"
     },
     {
         img: "jet",
         text: "_et",
-        opt: ["j", "g", "b"],
+        opt: ["j", "g", "b", "k"],
         answer: "j"
     },
     {
         img: "kangaroo",
         text: "_angaroo",
-        opt: ["k", "c", "g"],
+        opt: ["k", "c", "g", "r"],
         answer: "k"
     },
     {
         img: "lemon",
         text: "_emon",
-        opt: ["r", "l", "h"],
+        opt: ["r", "l", "h", "w"],
         answer: "l"
     },
     {
         img: "monkey",
         text: "_onkey",
-        opt: ["n", "m", "r"],
+        opt: ["n", "m", "r", "v"],
         answer: "m"
     },
     {
         img: "net",
         text: "_et",
-        opt: ["n", "m", "r"],
+        opt: ["n", "m", "r", "z"],
         answer: "n"
     },
     {
         img: "octopus",
         text: "_ctopus",
-        opt: ["o", "a", "u"],
+        opt: ["o", "a", "u", "x"],
         answer: "o"
     },
     {
         img: "penguin",
         text: "_enguin",
-        opt: ["p", "q", "b"],
+        opt: ["p", "q", "b", "z"],
         answer: "p"
     },
     {
         img: "queen",
         text: "_ueen",
-        opt: ["q", "c", "k"],
+        opt: ["q", "c", "k", "p"],
         answer: "q"
     },
     {
         img: "rabbit",
         text: "_abbit",
-        opt: ["l", "r", "t"],
+        opt: ["l", "r", "t", "y"],
         answer: "r"
     },
     {
         img: "sun",
         text: "_un",
-        opt: ["s", "z", "q"],
+        opt: ["s", "z", "q", "e"],
         answer: "s"
     },
     {
         img: "tent",
         text: "_ent",
-        opt: ["d", "t", "b"],
+        opt: ["d", "t", "b", "l"],
         answer: "t"
     },
     {
         img: "umbrella",
         text: "_mbrella",
-        opt: ["a", "u", "o"],
+        opt: ["a", "u", "o", "i"],
         answer: "u"
     },
     {
         img: "violin",
         text: "_iolin",
-        opt: ["v", "b", "g"],
+        opt: ["v", "b", "g", "w"],
         answer: "v"
     },
     {
         img: "wing",
         text: "_ing",
-        opt: ["w", "v", "b"],
+        opt: ["w", "v", "b", "t"],
         answer: "w"
     },
     {
         img: "x_fox",
         text: "fo_",
-        opt: ["x", "b", "v"],
+        opt: ["x", "b", "v", "z"],
         answer: "x"
     },
 
     {
         img: "yak",
         text: "_ak",
-        opt: ["y", "u", "w"],
+        opt: ["y", "u", "w", "j"],
         answer: "y"
     },
     {
         img: "zebra",
         text: "_ebra",
-        opt: ["z", "s", "v"],
+        opt: ["z", "s", "v", "r"],
         answer: "z"
     }, // vowel combinations
 ]
