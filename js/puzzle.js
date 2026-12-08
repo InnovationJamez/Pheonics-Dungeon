@@ -456,12 +456,6 @@ const BOSSY_E = [
         answer: "a e"
     },
     {
-        img: "blame",
-        text: "bl_m_",
-        opt: ["o e", "a e", "i e", "e e"],
-        answer: "a e"
-    },
-    {
         img: "tame",
         text: "t_m_",
         opt: ["o e", "a e", "i e", "e e"],
@@ -482,7 +476,7 @@ const BOSSY_E = [
     {
         img: "ripe",
         text: "r_p_",
-        opt: ["o e", "a e", "i e", "e e"],
+        opt: ["o e", "u e", "i e", "e e"],
         answer: "i e"
     }
 ];
