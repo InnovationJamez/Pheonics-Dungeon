@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/phonicsGame.css">
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+</head>
+
+<body>
+    <div class="root">
+        <div class="left">
+            <div class="inner-box">
+
+                <div class="game-outer">
+                    <div class="game-inner">
+                        <div id="imgDiv">
+                             <img id="gameImg" src="" alt="hello">
+                        </div>
+                        <div class="text-div">
+                            <p id="text"></p>
+                        </div>
+                        <div id="btnCon"></div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <div class="right">
+            <div class="inner-box">
+
+
+                <h1>Select Category</h1>
+                <ol id="listCon"></ol>
+                <button>Start</button>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/voiceControl.js"></script>
+    <script src="../js/puzzle.js"></script>
+    <script>
+
+
+        const BELL = "../sound/bell.mp3";
+        const BUZZER = "../sound/incorrect.mp3";
+
+        var bellAudio = new Audio(BELL);
+        var buzzerAudio = new Audio(BUZZER);
+
+        bellAudio.preload = 'auto';
+        buzzerAudio.preload = 'auto';
+
+        const QUEST = getAll();
+
+        let text = document.querySelector("#text");
+        let img = document.querySelector("#gameImg");
+        let btnCon = document.querySelector("#btnCon");
+
+        let index = 0;
+
+        function checkAnswer(numb) {
+            let select = QUEST[index];
+            if (select.opt[numb] == select.answer) {
+                index++;
+                setQuest();
+                bellAudio.currentTime = 0;
+                bellAudio.play();
+
+            }
+            else {
+                buzzerAudio.currentTime = 0;
+                buzzerAudio.play();
+            }
+        }
+
+        function setQuest() {
+            let select = QUEST[index];
+            select.opt.sort(() => Math.random() - 0.5);
+
+            text.textContent = select.text;
+            img.src = `../img/pheonics/${select.img}.png`;
+
+            btnCon.replaceChildren();
+
+            select.opt.forEach((str, index) => {
+                let btn = document.createElement('button');
+                btn.textContent = str;
+                btnCon.appendChild(btn);
+
+                btn.addEventListener('click', () => {
+                    checkAnswer(index);
+                });
+            });
+        }
+
+        setQuest();
+
+        img.addEventListener('click', () => {
+            let select = QUEST[index];
+            speakText(select.img);
+        });
+
+        window.onload = function () {
+
+            let listCon = document.querySelector('#listCon');
+
+            LIST.forEach((obj, index) => {
+                let label = document.createElement('label');
+                let input = document.createElement('input');
+                let li = document.createElement('li');
+                label.textContent = TYPES[index]
+                input.type = "checkbox";
+                li.appendChild(label);
+                li.appendChild(input);
+                listCon.appendChild(li);
+            });
+        }
+
+    </script>
+</body>
+
+</html>

@@ -456,12 +456,6 @@ const BOSSY_E = [
         answer: "a e"
     },
     {
-        img: "tame",
-        text: "t_m_",
-        opt: ["o e", "a e", "i e", "e e"],
-        answer: "a e"
-    },
-    {
         img: "kite",
         text: "k_t_",
         opt: ["o e", "a e", "i e", "e e"],
@@ -509,26 +503,28 @@ const LB_BL = [
         answer: "bl"
     }
 ];
+
 const LB_CL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "cloud",
+        text: "__oud",
+        opt: ["cl", "gl", "tl", "ol"],
+        answer: "cl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "clip",
+        text: "__ip",
+        opt: ["cl", "gl", "tl", "ol"],
+        answer: "cl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "clay",
+        text: "__ay",
+        opt: ["cl", "gl", "tl", "ol"],
+        answer: "cl"
     }
 ]; 
+
 const LB_FL = [
     {
         img: "",
@@ -1298,14 +1294,15 @@ template
 
 const TYPES = [
     "BASIC", "AI","EE","EA","OA","OO","OI",
-    "OY","OU","OW","AR","ER","IR","BOSSY E","L BLEND BL"
+    "OY","OU","OW","AR","ER","IR","BOSSY E",
+    "L BLEND BL","L BLEND CL"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
     BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
-    BOSSY_E, LB_BL
+    BOSSY_E, LB_BL, LB_CL
 ]
 
 const getAll = () => {
