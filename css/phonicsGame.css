@@ -105,6 +105,7 @@ body,
 .right-inner {
     width: 80%;
     height: 90%;
+    overflow-y: scroll;
 }
 
 table, tr {
