@@ -166,25 +166,25 @@ const VC_AI = [
     {
         img: "train",
         text: "tr__n",
-        opt: ["ai", "ea", "ee"],
+        opt: ["ai", "ea", "ee", "ou"],
         answer: "ai"
     },
     {
         img: "chair",
         text: "ch__r",
-        opt: ["ea", "ai", "oa"],
+        opt: ["ea", "ai", "oa", "ou"],
         answer: "ai"
     },
     {
         img: "brain",
         text: "br__n",
-        opt: ["oo", "ee", "ai"],
+        opt: ["oo", "ee", "ai", "ou"],
         answer: "ai"
     },
     {
         img: "rainbow",
         text: "r__nbow",
-        opt: ["oo", "ee", "ai"],
+        opt: ["oo", "ee", "ai", "ou"],
         answer: "ai"
     }
 ];
@@ -193,19 +193,19 @@ const VC_EE = [
     {
         img: "tree",
         text: "tr__",
-        opt: ["ee", "ea", "ai"],
+        opt: ["ee", "ea", "ai", "ou"],
         answer: "ee"
     },
     {
         img: "queen",
         text: "qu__n",
-        opt: ["ee", "ea", "oo"],
+        opt: ["ee", "ea", "oo", "ou"],
         answer: "ee"
     },
     {
         img: "green",
         text: "gr__n",
-        opt: ["ee", "ea", "oa"],
+        opt: ["ee", "ea", "oa", "ou"],
         answer: "ee"
     }
 ];
@@ -214,19 +214,19 @@ const VC_EA = [
     {
         img: "bread",
         text: "br__d",
-        opt: ["ea", "ee", "ai"],
+        opt: ["ea", "ee", "ai", "ou"],
         answer: "ea"
     },
     {
         img: "sweater",
         text: "sw__ter",
-        opt: ["ea", "ee", "oa"],
+        opt: ["ea", "ee", "oa", "ou"],
         answer: "ea"
     },
     {
         img: "teacher",
         text: "t__cher",
-        opt: ["ea", "ee", "oa"],
+        opt: ["ea", "ee", "oa", "ou"],
         answer: "ea"
     }
 ];
@@ -235,19 +235,19 @@ const VC_OA = [
     {
         img: "goat",
         text: "g__t",
-        opt: ["oa", "oo", "ea"],
+        opt: ["oa", "oo", "ea", "ou"],
         answer: "oa"
     },
     {
         img: "boat",
         text: "b__t",
-        opt: ["oa", "oo", "ea"],
+        opt: ["oa", "oo", "ea", "ou"],
         answer: "oa"
     },
     {
         img: "coat",
         text: "c__t",
-        opt: ["oa", "oo", "ea"],
+        opt: ["oa", "oo", "ea", "ou"],
         answer: "oa"
     }
 ];
@@ -256,19 +256,19 @@ const VC_OO = [
     {
         img: "moon",
         text: "m__n",
-        opt: ["oo", "oa", "oi"],
+        opt: ["oo", "oa", "oi", "ou"],
         answer: "oo"
     },
     {
         img: "spoon",
         text: "sp__n",
-        opt: ["oo", "oa", "ee"],
+        opt: ["oo", "oa", "ee", "ou"],
         answer: "oo"
     },
     {
         img: "broom",
         text: "br__m",
-        opt: ["oo", "ea", "ao"],
+        opt: ["oo", "ea", "ao", "ou"],
         answer: "oo"
     }
 ];
@@ -287,19 +287,19 @@ const VC_OI = [
     {
         img: "coin",
         text: "c__n",
-        opt: ["oi", "ow", "oy"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oi"
     },
     {
         img: "foil",
         text: "f__l",
-        opt: ["oi", "ou", "oy"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oi"
     },
     {
         img: "spoil",
         text: "sp__l",
-        opt: ["oi", "ow", "oy"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oi"
     }
 ];
@@ -308,19 +308,19 @@ const VC_OY = [
     {
         img: "boy",
         text: "b__",
-        opt: ["oy", "oi", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oy"
     },
     {
         img: "toy",
         text: "t__",
-        opt: ["oy", "oi", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oy"
     },
     {
         img: "joy",
         text: "j__",
-        opt: ["oy", "oi", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "oy"
     }
 ];
@@ -329,19 +329,19 @@ const VC_OU = [
     {
         img: "mouth",
         text: "m__th",
-        opt: ["ou", "oa", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "ou"
     },
     {
         img: "cloud",
         text: "cl__d",
-        opt: ["ou", "oa", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "ou"
     },
     {
         img: "shout",
         text: "sh__t",
-        opt: ["ou", "oa", "ow"],
+        opt: ["oi", "ow", "oy", "ou"],
         answer: "ou"
     }
 ];
@@ -350,19 +350,19 @@ const VC_OW = [
     {
         img: "snow",
         text: "sn__",
-        opt: ["ow", "ou", "aw"],
+        opt: ["ow", "ou", "aw", "ew"],
         answer: "ow"
     },
     {
         img: "cow",
         text: "c__",
-        opt: ["ow", "oa", "ie"],
+        opt: ["ow", "oa", "ie", "ew"],
         answer: "ow"
     },
     {
         img: "rainbow",
         text: "rainb__",
-        opt: ["ow", "ou", "ew"],
+        opt: ["ow", "ou", "ew", "aw"],
         answer: "ow"
     }
 ];
@@ -484,6 +484,24 @@ const BOSSY_E = [
         text: "fl_m_",
         opt: ["o e", "a e", "i e", "e e"],
         answer: "a e"
+    },
+        {
+        img: "globe",
+        text: "gl_b_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
+    },
+    {
+        img: "glove",
+        text: "gl_v_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
+    },
+    {
+        img: "plane",
+        text: "pl_n_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
     }
 ];
 
@@ -499,19 +517,19 @@ const LB_BL = [
     {
         img: "black",
         text: "__ack",
-        opt: ["bl", "br", "pl"],
+        opt: ["bl", "br", "pl", "tr"],
         answer: "bl"
     },
     {
         img: "block",
         text: "__ock",
-        opt: ["bl", "br", "pl"],
+        opt: ["bl", "br", "pl", "tr"],
         answer: "bl"
     },
     {
         img: "blanket",
         text: "__anket",
-        opt: ["bl", "br", "pl"],
+        opt: ["bl", "br", "pl", "tr"],
         answer: "bl"
     }
 ];
@@ -560,42 +578,43 @@ const LB_FL = [
 
 const LB_GL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "globe",
+        text: "__obe",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "gl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "glove",
+        text: "__ove",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "gl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "glacier",
+        text: "__acier",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "gl"
     }
 ]; 
+
 const LB_PL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "plane",
+        text: "__ane",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "pl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "plug",
+        text: "__ug",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "pl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "plant",
+        text: "__ant",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "pl"
     }
 ]; 
 const LB_SL = [
@@ -1304,18 +1323,17 @@ template
 */
 
 // names of types
-
 const TYPES = [
     "BASIC", "AI","EE","EA","OA","OO","OI",
     "OY","OU","OW","AR","ER","IR","BOSSY E",
-    "L BLEND BL","L BLEND CL", "L BLEND FL"
+    "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
     BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
-    BOSSY_E, LB_BL, LB_CL, LB_FL
+    BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL
 ]
 
 const getAll = () => {
