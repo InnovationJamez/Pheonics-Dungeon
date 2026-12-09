@@ -420,6 +420,12 @@ const RC_ER = [
         text: "wat__",
         opt: ["ar", "er", "ir", "or"],
         answer: "er"
+    },
+    {
+        img: "flower",
+        text: "flow__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     }
 ];
 
@@ -472,6 +478,12 @@ const BOSSY_E = [
         text: "r_p_",
         opt: ["o e", "u e", "i e", "e e"],
         answer: "i e"
+    },
+    {
+        img: "flame",
+        text: "fl_m_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
     }
 ];
 
@@ -527,24 +539,25 @@ const LB_CL = [
 
 const LB_FL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "flower",
+        text: "__ower",
+        opt: ["fl", "hl", "tr", "pl"],
+        answer: "fl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "flag",
+        text: "__ag",
+        opt: ["fl", "hl", "tr", "pl"],
+        answer: "fl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "flame",
+        text: "__ame",
+        opt: ["fl", "hl", "tr", "pl"],
+        answer: "fl"
     }
 ]; 
+
 const LB_GL = [
     {
         img: "",
@@ -1295,14 +1308,14 @@ template
 const TYPES = [
     "BASIC", "AI","EE","EA","OA","OO","OI",
     "OY","OU","OW","AR","ER","IR","BOSSY E",
-    "L BLEND BL","L BLEND CL"
+    "L BLEND BL","L BLEND CL", "L BLEND FL"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
     BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
-    BOSSY_E, LB_BL, LB_CL
+    BOSSY_E, LB_BL, LB_CL, LB_FL
 ]
 
 const getAll = () => {
@@ -1310,6 +1323,18 @@ const getAll = () => {
 
     LIST.forEach(obj => {
         output = output.concat(obj);
+    });
+
+    return output;
+}
+
+const getSelect = (list) => {
+        let output = [];
+
+    LIST.forEach((obj, index) => {
+        if(list[index] == true){
+           output = output.concat(obj); 
+        }
     });
 
     return output;
