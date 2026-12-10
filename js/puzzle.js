@@ -267,6 +267,75 @@ const VC_OO = [
         text: "br__m",
         opt: ["oo", "ea", "ao", "ou"],
         answer: "oo"
+    },
+    {
+        img: "scooter",
+        text: "sc__ter",
+        opt: ["oo", "ea", "ao", "ou"],
+        answer: "oo"
+    }
+];
+
+const VC_UI = [
+    {
+        img: "fruit",
+        text: "fr__t",
+        opt: ["oo", "ui", "ee", "ou"],
+        answer: "ui"
+    },
+    {
+        img: "suit",
+        text: "s__t",
+        opt: ["oo", "ui", "ee", "ou"],
+        answer: "ui"
+    },
+    {
+        img: "juice",
+        text: "j__ce",
+        opt: ["oo", "ui", "ee", "ou"],
+        answer: "ui"
+    }
+];
+
+const VC_IE = [
+    {
+        img: "friend",
+        text: "fr__nd",
+        opt: ["ie", "ui", "ee", "ou"],
+        answer: "ie"
+    },
+    {
+        img: "pie",
+        text: "p__",
+        opt: ["ie", "ui", "ee", "ou"],
+        answer: "ie"
+    },
+    {
+        img: "die",
+        text: "d__",
+        opt: ["ie", "ui", "ee", "ou"],
+        answer: "ie"
+    }
+];
+
+const VC_UE = [
+    {
+        img: "statue",
+        text: "stat__",
+        opt: ["ie", "ui", "ue", "ou"],
+        answer: "ue"
+    },
+    {
+        img: "blue",
+        text: "bl__",
+        opt: ["ie", "ui", "ue", "ou"],
+        answer: "ue"
+    },
+    {
+        img: "glue",
+        text: "gl__",
+        opt: ["ie", "ui", "ue", "ou"],
+        answer: "ue"
     }
 ];
 
@@ -419,6 +488,12 @@ const RC_ER = [
         text: "slipp__",
         opt: ["ar", "er", "ir", "or"],
         answer: "er"
+    },
+    {
+        img: "scooter",
+        text: "scoot__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     }
 ];
 
@@ -498,15 +573,24 @@ const BOSSY_E = [
         text: "dr_n_",
         opt: ["o e", "a e", "i e", "e e"],
         answer: "o e"
+    },
+    {
+        img: "grapes",
+        text: "gr_p_s",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
+    },
+    {
+        img: "scone",
+        text: "sc_n_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
     }
 ];
 
 /*
 L‑Blends
-Examples: bl, cl, fl, gl, pl, sl
-Sample words: black, clap, flip, glad, play, sleep 
-Enchanted Learning
-Enchanted Learning
+Examples: bl, cl, fl, gl, pl, sl 
 */
 
 const LB_BL = [
@@ -525,6 +609,12 @@ const LB_BL = [
     {
         img: "blanket",
         text: "__anket",
+        opt: ["bl", "br", "pl", "tr"],
+        answer: "bl"
+    },
+    {
+        img: "blue",
+        text: "__ue",
         opt: ["bl", "br", "pl", "tr"],
         answer: "bl"
     }
@@ -590,6 +680,12 @@ const LB_GL = [
         text: "__acier",
         opt: ["gl", "bl", "fl", "pl"],
         answer: "gl"
+    },
+    {
+        img: "glue",
+        text: "__ue",
+        opt: ["gl", "bl", "fl", "pl"],
+        answer: "gl"
     }
 ]; 
 
@@ -639,8 +735,6 @@ const LB_SL = [
 R‑Blends
 Examples: br, cr, dr, fr, gr, pr, tr
 Sample words: brag, crab, drop, frog, grin, pride, tree 
-Enchanted Learning
-Enchanted Learning
 */
 
 const RB_BR = [
@@ -715,84 +809,84 @@ const RB_DR = [
 const RB_FR = [
     {
         img: "frog",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__og",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "fr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "fruit",
+        text: "__uit",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "fr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "friend",
+        text: "__iend",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "fr"
     }
 ];
 
 const RB_GR = [
     {
         img: "green",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__een",
+        opt: ["cr", "dr", "gr", "br"],
+        answer: "gr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "grapes",
+        text: "__apes",
+        opt: ["cr", "dr", "gr", "br"],
+        answer: "gr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "grill",
+        text: "__ill",
+        opt: ["cr", "dr", "gr", "br"],
+        answer: "gr"
     }
 ];
 
 const RB_PR = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "present",
+        text: "__esent",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "pr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "pretzel",
+        text: "__etzel",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "pr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "princess",
+        text: "__incess",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "pr"
     }
 ];
 
 const RB_TR = [
     {
         img: "tree",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__ee",
+        opt: ["cr", "dr", "pr", "tr"],
+        answer: "tr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "train",
+        text: "__ain",
+        opt: ["cr", "dr", "pr", "tr"],
+        answer: "tr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "tractor",
+        text: "__actor",
+        opt: ["cr", "dr", "pr", "tr"],
+        answer: "tr"
     }
 ];
 
@@ -800,49 +894,47 @@ const RB_TR = [
 S‑Blends
 Examples: sc, sk, sm, sn, sp, st, sw
 Sample words: scale, skip, smell, snow, spot, stop, swim 
-Enchanted Learning
-Enchanted Learning
 */
 
 const SB_SC = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "scooter",
+        text: "__ooter",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sc"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "scone",
+        text: "__one",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sc"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "scarf",
+        text: "__arf",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sc"
     }
 ];
 
 const SB_SK = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "skate",
+        text: "__ate",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sk"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "skip",
+        text: "__ip",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sk"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "skirt",
+        text: "__irt",
+        opt: ["sc", "sk", "sp", "st"],
+        answer: "sk"
     }
 ];
 
@@ -1300,18 +1392,21 @@ template
 
 // names of types
 const TYPES = [
-    "BASIC", "AI","EE","EA","OA","OO","OI",
-    "OY","OU","OW","AR","ER","IR","BOSSY E",
+    "BASIC", "AI","EE","EA","OA","OO","UI","IE", "UE",
+    "OI","OY","OU","OW","AR","ER","IR","BOSSY E",
     "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL", "L BLEND SL",
-    "R BLEND BR", "R BLEND CR", "R BLEND DR"
+    "R BLEND BR", "R BLEND CR", "R BLEND DR", "R BLEND FR", "R BLEND GR", "R BLEND TR", "R BLEND PR",
+    "S BLEND SC", "S BLEND SK"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
-    BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
+    BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, VC_UI, VC_IE, VC_UE,
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
     BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL, LB_SL,
-    RB_BR, RB_CR, RB_DR
+    RB_BR, RB_CR, RB_DR, RB_FR, RB_GR, RB_TR, RB_PR,
+    SB_SC, SB_SK
+
 ]
 
 const getAll = () => {
