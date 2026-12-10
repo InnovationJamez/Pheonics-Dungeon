@@ -210,6 +210,24 @@ const VC_EE = [
         text: "gr__n",
         opt: ["ee", "ea", "oa", "ou"],
         answer: "ee"
+    },
+    {
+        img: "sweet",
+        text: "sw__t",
+        opt: ["ee", "ea", "oa", "ou"],
+        answer: "ee"
+    },
+    {
+        img: "cheese",
+        text: "ch__se",
+        opt: ["ee", "ea", "oa", "ou"],
+        answer: "ee"
+    },
+    {
+        img: "teeth",
+        text: "t__th",
+        opt: ["ee", "ea", "oa", "ou"],
+        answer: "ee"
     }
 ];
 
@@ -461,6 +479,12 @@ const RC_AR = [
         text: "j__",
         opt: ["ar", "er", "ir", "or"],
         answer: "ar"
+    },
+    {
+        img: "earth",
+        text: "e__th",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
     }
 ];
 
@@ -604,7 +628,7 @@ const BOSSY_E = [
         opt: ["o e", "a e", "i e", "e e"],
         answer: "a e"
     },
-        {
+    {
         img: "smile",
         text: "sm_l_",
         opt: ["o e", "a e", "i e", "e e"],
@@ -669,7 +693,7 @@ const LB_CL = [
         opt: ["cl", "gl", "tl", "ol"],
         answer: "cl"
     }
-]; 
+];
 
 const LB_FL = [
     {
@@ -690,7 +714,7 @@ const LB_FL = [
         opt: ["fl", "hl", "tr", "pl"],
         answer: "fl"
     }
-]; 
+];
 
 const LB_GL = [
     {
@@ -717,7 +741,7 @@ const LB_GL = [
         opt: ["gl", "bl", "fl", "pl"],
         answer: "gl"
     }
-]; 
+];
 
 const LB_PL = [
     {
@@ -738,7 +762,7 @@ const LB_PL = [
         opt: ["gl", "bl", "fl", "pl"],
         answer: "pl"
     }
-]; 
+];
 
 const LB_SL = [
     {
@@ -922,7 +946,7 @@ const RB_TR = [
 
 /*
 S‑Blends
-Examples: sc, sk, sm, sn, sp, st, sw
+Examples: sc, sk, sm, sn, sp, st, sw, sl
 Sample words: scale, skip, smell, snow, spot, stop, swim 
 */
 
@@ -1013,64 +1037,91 @@ const SB_SN = [
 const SB_SP = [
     {
         img: "spoil",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__oil",
+        opt: ["sm", "sp", "sn", "sq"],
+        answer: "sp"
     },
     {
         img: "spoon",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__oon",
+        opt: ["sm", "sp", "sn", "sq"],
+        answer: "sp"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "spider",
+        text: "__ider",
+        opt: ["sm", "sp", "sn", "sq"],
+        answer: "sp"
     }
 ];
 
 const SB_ST = [
     {
         img: "star",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__ar",
+        opt: ["sm", "sp", "st", "sq"],
+        answer: "st"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "statue",
+        text: "__atue",
+        opt: ["sm", "sp", "st", "sq"],
+        answer: "st"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "stick",
+        text: "__ick",
+        opt: ["sm", "sp", "st", "sq"],
+        answer: "st"
     }
 ];
 
 const SB_SW = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "sweater",
+        text: "__eater",
+        opt: ["sm", "sw", "sn", "sv"],
+        answer: "sw"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "swim",
+        text: "__im",
+        opt: ["sm", "sw", "sn", "sv"],
+        answer: "sw"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "sweet",
+        text: "__eet",
+        opt: ["sm", "sw", "sn", "sv"],
+        answer: "sw"
     }
+];
+
+const SB_SL = [
+    {
+        img: "sloth",
+        text: "__oth",
+        opt: ["sl", "sw", "sn", "sv"],
+        answer: "sl"
+    },
+    {
+        img: "slug",
+        text: "__ug",
+        opt: ["sl", "sw", "sn", "sv"],
+        answer: "sl"
+    },
+    {
+        img: "slipper",
+        text: "__ipper",
+        opt: ["sl", "sw", "sn", "sv"],
+        answer: "sl"
+    },
+    {
+        img: "sled",
+        text: "__ed",
+        opt: ["sl", "sw", "sn", "sv"],
+        answer: "sl"
+    },
 ];
 
 /*
@@ -1083,6 +1134,160 @@ Enchanted Learning
 
 const TB_TW = [
     {
+        img: "twelve",
+        text: "__elve",
+        opt: ["tw", "tr", "tv", "tb"],
+        answer: "tw"
+    },
+    {
+        img: "twenty",
+        text: "__enty",
+        opt: ["tw", "tr", "tv", "tb"],
+        answer: "tw"
+    },
+    {
+        img: "twig",
+        text: "__ig",
+        opt: ["tw", "tr", "tv", "tb"],
+        answer: "tw"
+    }
+];
+
+
+
+/*
+Consonant Digraphs (Not Blends)
+These create a single sound: ch, sh, th, ph, wh, wr, ck, gh.
+*/
+
+const CD_CH = [
+    {
+        img: "chair",
+        text: "__air",
+        opt: ["ch", "ph", "ck", "sh"],
+        answer: "ch"
+    },
+    {
+        img: "cheese",
+        text: "__eese",
+        opt: ["ch", "ph", "ck", "sh"],
+        answer: "ch"
+    },
+    {
+        img: "chicken",
+        text: "__icken",
+        opt: ["ch", "ph", "ck", "sh"],
+        answer: "ch"
+    }
+];
+
+const CD_SH = [
+    {
+        img: "shirt",
+        text: "__irt",
+        opt: ["sh", "ch", "ph", "gh"],
+        answer: "sh"
+    },
+    {
+        img: "shout",
+        text: "__out",
+        opt: ["sh", "ch", "ph", "gh"],
+        answer: "sh"
+    },
+    {
+        img: "ship",
+        text: "__ip",
+        opt: ["sh", "ch", "ph", "gh"],
+        answer: "sh"
+    }
+];
+
+const CD_TH = [
+    { 
+        img: "earth",
+        text: "ear__",
+        opt: ["th", "sh", "ch", "gh"],
+        answer: "th"
+    },
+    {
+        img: "teeth",
+        text: "tee__",
+        opt: ["th", "sh", "ch", "gh"],
+        answer: "th"
+    },
+    {
+        img: "sloth",
+        text: "slo__",
+        opt: ["th", "sh", "ch", "gh"],
+        answer: "th"
+    }
+];
+
+const CD_PH = [
+    {
+        img: "elephant",
+        text: "ele__ant",
+        opt: ["th", "ph", "ch", "gh"],
+        answer: "ph"
+    },
+    {
+        img: "dolphin",
+        text: "dol__in",
+        opt: ["th", "ph", "ch", "gh"],
+        answer: "ph"
+    },
+    {
+        img: "trophy",
+        text: "tro__y",
+        opt: ["th", "ph", "ch", "gh"],
+        answer: "ph"
+    }
+];
+
+const CD_WH = [
+    {
+        img: "whale",
+        text: "__ale",
+        opt: ["wh", "ph", "ch", "gh"],
+        answer: "wh"
+    },
+    {
+        img: "wheel",
+        text: "__eel",
+        opt: ["wh", "ph", "ch", "gh"],
+        answer: "wh"
+    },
+    {
+        img: "whistle",
+        text: "__istle",
+        opt: ["wh", "ph", "ch", "gh"],
+        answer: "wh"
+    }
+];
+
+const CD_WR = [ // add to others still TO DO
+    {
+        img: "wrench",
+        text: "__ench",
+        opt: ["wh", "wr", "ch", "gh"],
+        answer: "wr"
+    },
+    {
+        img: "write",
+        text: "__ite",
+        opt: ["wh", "wr", "ch", "gh"],
+        answer: "wr"
+    },
+    {
+        img: "wreath",
+        text: "__eath",
+        opt: ["wh", "wr", "ch", "gh"],
+        answer: "wr"
+    }
+];
+
+const CD_CK = [
+    {
         img: "",
         text: "",
         opt: ["", "", ""],
@@ -1101,6 +1306,28 @@ const TB_TW = [
         answer: ""
     }
 ];
+
+const CD_GH = [
+    {
+        img: "",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    },
+    {
+        img: "",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    },
+    {
+        img: "",
+        text: "",
+        opt: ["", "", ""],
+        answer: ""
+    }
+];
+
 
 /*
 three letter combo
@@ -1235,180 +1462,6 @@ const TR_SCR = [
 
 
 /*
-Consonant Digraphs (Not Blends)
-These create a single sound: ch, sh, th, ph, wh, wr, ck, gh.
-*/
-
-const CD_CH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_SH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_TH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_PH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_WH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_WR = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_CK = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const CD_GH = [
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-
-/*
 template
 
 {
@@ -1422,21 +1475,24 @@ template
 
 // names of types
 const TYPES = [
-    "BASIC", "AI","EE","EA","OA","OO","UI","IE", "UE",
-    "OI","OY","OU","OW","AR","ER","IR","BOSSY E",
-    "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL", "L BLEND SL",
+    "BASIC", "AI", "EE", "EA", "OA", "OO", "UI", "IE", "UE",
+    "OI", "OY", "OU", "OW", "AR", "ER", "IR", "BOSSY E",
+    "L BLEND BL", "L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL", "L BLEND SL",
     "R BLEND BR", "R BLEND CR", "R BLEND DR", "R BLEND FR", "R BLEND GR", "R BLEND TR", "R BLEND PR",
-    "S BLEND SC", "S BLEND SK", "S BLEND SM", "S BLEND SN"
+    "S BLEND SC", "S BLEND SK", "S BLEND SM", "S BLEND SN", "S BLEND SP", "S BLEND ST", "S BLEND SW", "S BLEND SL",
+    "T BLEND TW",
+    "Consonant Digraphs CH", "Consonant Digraphs SH","Consonant Digraphs TH","Consonant Digraphs PH",
+    "Consonant Digraphs WH", "Consonant Digraphs WR"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
     BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, VC_UI, VC_IE, VC_UE,
-    VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
+    VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR,
     BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL, LB_SL,
     RB_BR, RB_CR, RB_DR, RB_FR, RB_GR, RB_TR, RB_PR,
-    SB_SC, SB_SK, SB_SM, SB_SN
-
+    SB_SC, SB_SK, SB_SM, SB_SN, SB_SP, SB_ST, SB_SW, SB_SL, TB_TW,
+    CD_CH, CD_SH, CD_TH, CD_PH, CD_WH, CD_WR
 ]
 
 const getAll = () => {
@@ -1450,11 +1506,11 @@ const getAll = () => {
 }
 
 const getSelect = (list) => {
-        let output = [];
+    let output = [];
 
     LIST.forEach((obj, index) => {
-        if(list[index] == true){
-           output = output.concat(obj); 
+        if (list[index] == true) {
+            output = output.concat(obj);
         }
     });
 
