@@ -2,7 +2,7 @@ const BASIC = [
     {
         img: "apple",
         text: "_pple",
-        opt: ["a", "o", "u", "f"],
+        opt: ["a", "o", "u", "i"],
         answer: "a"
     },
     {
@@ -158,10 +158,7 @@ const BASIC = [
     }, // vowel combinations
 ]
 
-// Vowel Digraphs
-/*
-Vowel Digraphs
-*/
+// Vowel Digraphs ai/ay ee/ea oa/oe ie/ue oo au
 const VC_AI = [
     {
         img: "train",
@@ -273,16 +270,7 @@ const VC_OO = [
     }
 ];
 
-
-/*
-DIPTHONGS 
-
-oi - coin
-oy - boy
-
-ou - loud
-ow - cow / snow
-*/
+// DIPTHONGS igh/ight/my ay
 const VC_OI = [
     {
         img: "coin",
@@ -364,17 +352,16 @@ const VC_OW = [
         text: "rainb__",
         opt: ["ow", "ou", "ew", "aw"],
         answer: "ow"
+    },
+    {
+        img: "crown",
+        text: "cr__n",
+        opt: ["ow", "ou", "ew", "aw"],
+        answer: "ow"
     }
 ];
 
-/*
-R CONTROLLED
-r controlled 
-ar - car
-er - her
-ir - bird
-*/
-
+// R CONTROLLED
 const RC_AR = [
     {
         img: "car",
@@ -426,6 +413,12 @@ const RC_ER = [
         text: "flow__",
         opt: ["ar", "er", "ir", "or"],
         answer: "er"
+    },
+    {
+        img: "slipper",
+        text: "slipp__",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "er"
     }
 ];
 
@@ -450,10 +443,7 @@ const RC_IR = [
     }
 ];
 
-/*
-SILENT E
-a_e - cake / kite / home
-*/
+// SILENT E
 const BOSSY_E = [
     {
         img: "game",
@@ -485,7 +475,7 @@ const BOSSY_E = [
         opt: ["o e", "a e", "i e", "e e"],
         answer: "a e"
     },
-        {
+    {
         img: "globe",
         text: "gl_b_",
         opt: ["o e", "a e", "i e", "e e"],
@@ -502,6 +492,12 @@ const BOSSY_E = [
         text: "pl_n_",
         opt: ["o e", "a e", "i e", "e e"],
         answer: "a e"
+    },
+    {
+        img: "drone",
+        text: "dr_n_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
     }
 ];
 
@@ -617,24 +613,25 @@ const LB_PL = [
         answer: "pl"
     }
 ]; 
+
 const LB_SL = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "sled",
+        text: "__ed",
+        opt: ["gl", "sl", "fl", "zl"],
+        answer: "sl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "slug",
+        text: "__ug",
+        opt: ["gl", "sl", "fl", "zl"],
+        answer: "sl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "slipper",
+        text: "__ipper",
+        opt: ["gl", "sl", "fl", "zl"],
+        answer: "sl"
     }
 ];
 
@@ -649,69 +646,69 @@ Enchanted Learning
 const RB_BR = [
     {
         img: "brain",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__ain",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "br"
     },
     {
         img: "broom",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__oom",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "br"
     },
     {
         img: "bread",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "__ead",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "br"
     },
     {
         img: "umbrella",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "um__ella",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "br"
     }
 ];
 
 const RB_CR = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "crab",
+        text: "__ab",
+        opt: ["cr", "gr", "pr", "br"],
+        answer: "cr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "crown",
+        text: "__own",
+        opt: ["cr", "gr", "pr", "br"],
+        answer: "cr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "crayon",
+        text: "__ayon",
+        opt: ["cr", "gr", "pr", "br"],
+        answer: "cr"
     }
 ];
 
 const RB_DR = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "drone",
+        text: "__one",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "dr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "dragon",
+        text: "__agon",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "dr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "dress",
+        text: "__ess",
+        opt: ["cr", "dr", "pr", "br"],
+        answer: "dr"
     }
 ];
 
@@ -971,27 +968,6 @@ const TB_TW = [
     },
     {
         img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    }
-];
-
-const TB_TR = [
-    {
-        img: "tree",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "train",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -1326,14 +1302,16 @@ template
 const TYPES = [
     "BASIC", "AI","EE","EA","OA","OO","OI",
     "OY","OU","OW","AR","ER","IR","BOSSY E",
-    "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL"
+    "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL", "L BLEND SL",
+    "R BLEND BR", "R BLEND CR", "R BLEND DR"
 ]
 
 // list of pheonics to itterate through
 const LIST = [
     BASIC, VC_AI, VC_EE, VC_EA, VC_OA, VC_OO, 
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
-    BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL
+    BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL, LB_SL,
+    RB_BR, RB_CR, RB_DR
 ]
 
 const getAll = () => {
