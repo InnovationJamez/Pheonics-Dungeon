@@ -183,6 +183,12 @@ const VC_AI = [
         text: "r__nbow",
         opt: ["oo", "ee", "ai", "ou"],
         answer: "ai"
+    },
+    {
+        img: "snail",
+        text: "sn__l",
+        opt: ["oo", "ee", "ai", "ou"],
+        answer: "ai"
     }
 ];
 
@@ -515,6 +521,12 @@ const RC_IR = [
         text: "g__l",
         opt: ["ar", "er", "ir", "or"],
         answer: "ir"
+    },
+    {
+        img: "skirt",
+        text: "sk__t",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ir"
     }
 ];
 
@@ -585,7 +597,25 @@ const BOSSY_E = [
         text: "sc_n_",
         opt: ["o e", "a e", "i e", "e e"],
         answer: "o e"
-    }
+    },
+    {
+        img: "skate",
+        text: "sk_t_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "a e"
+    },
+        {
+        img: "smile",
+        text: "sm_l_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "i e"
+    },
+    {
+        img: "smoke",
+        text: "sm_k_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "o e"
+    },
 ];
 
 /*
@@ -940,43 +970,43 @@ const SB_SK = [
 
 const SB_SM = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "smile",
+        text: "__ile",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sm"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "smoke",
+        text: "__oke",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sm"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "smock",
+        text: "__ock",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sm"
     }
 ];
 
 const SB_SN = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "snow",
+        text: "__ow",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sn"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "snail",
+        text: "__ail",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sn"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "snack",
+        text: "__ack",
+        opt: ["sm", "sk", "sn", "st"],
+        answer: "sn"
     }
 ];
 
@@ -988,7 +1018,7 @@ const SB_SP = [
         answer: ""
     },
     {
-        img: "",
+        img: "spoon",
         text: "",
         opt: ["", "", ""],
         answer: ""
@@ -1396,7 +1426,7 @@ const TYPES = [
     "OI","OY","OU","OW","AR","ER","IR","BOSSY E",
     "L BLEND BL","L BLEND CL", "L BLEND FL", "L BLEND GL", "L BLEND PL", "L BLEND SL",
     "R BLEND BR", "R BLEND CR", "R BLEND DR", "R BLEND FR", "R BLEND GR", "R BLEND TR", "R BLEND PR",
-    "S BLEND SC", "S BLEND SK"
+    "S BLEND SC", "S BLEND SK", "S BLEND SM", "S BLEND SN"
 ]
 
 // list of pheonics to itterate through
@@ -1405,7 +1435,7 @@ const LIST = [
     VC_OI, VC_OY, VC_OU, VC_OW, RC_AR, RC_ER, RC_IR, 
     BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL, LB_SL,
     RB_BR, RB_CR, RB_DR, RB_FR, RB_GR, RB_TR, RB_PR,
-    SB_SC, SB_SK
+    SB_SC, SB_SK, SB_SM, SB_SN
 
 ]
 
