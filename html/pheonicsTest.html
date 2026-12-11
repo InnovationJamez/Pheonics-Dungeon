@@ -4,164 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pheonics Test</title>
+    <title>Phonics Test</title>
+    <link rel="stylesheet" href="../css/phonicsGame.css">
     <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
-    <style>
-        html,
-        body,
-        #root {
-            width: 100%;
-            height: 100%;
-            margin: 0;
-            overflow: hidden;
-        }
-
-        #root {
-            display: flex;
-            flex-direction: row;
-        }
-
-        #game,
-        #control {
-            height: 100%;
-        }
-
-        #control {
-            width: 30%;
-        }
-
-        #game {
-            width: 70%;
-        }
-
-        .inner-box {
-            background-color: rgb(164, 164, 164);
-            border-radius: 20px;
-            height: 90%;
-            width: 90%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            margin: 5%;
-        }
-
-        #questBox {
-            display: inline-block;
-            width: 50%;
-            height: 50%;
-        }
-    </style>
 </head>
 
 <body>
-
-    <div id="root">
-
-        <div id="game">
+    <div class="root">
+        <div class="left">
             <div class="inner-box">
-                <div id="questBox">
-                    <img style="height: 20vh;" id="img" src="" alt="">
-                    <p id="text"></p>
 
-                    <div id="btnCon"></div>
+                <div class="game-outer">
+                    <div class="game-inner">
+                        <div id="imgDiv">
+                            <img id="gameImg" src="" alt="hello">
+                        </div>
+                        <div class="text-div">
+                            <p id="text"></p>
+                        </div>
+                        <div id="btnCon"></div>
+                    </div>
                 </div>
             </div>
         </div>
-
-        <div id="control">
+        <div class="right">
             <div class="inner-box">
-                <h1>Select Category</h1>
-                <ol id="listCon"></ol>
-                <button>Start</button>
+                <div class="right-outer">
+                    <div class="right-inner">
+                        <h1>Select Category</h1>
+                        <div class="table-con">
+                            <table id="listCon">
+                                <tr>
+                                    <th>Type</th>
+                                    <th>Check</th>
+                                </tr>
+                            </table>
+                        </div>
+                        <div>
+                            <label for="random">Random: </label>
+                            <input id="random" type="checkbox">
+                        </div>
+                        <button id="startBtn">Start</button>
+                    </div>
+                </div>
             </div>
         </div>
-
     </div>
-
-
 
     <script src="../js/voiceControl.js"></script>
     <script src="../js/puzzle.js"></script>
-    <script>
-
-
-        const BELL = "../sound/bell.mp3";
-        const BUZZER = "../sound/incorrect.mp3";
-
-        var bellAudio = new Audio(BELL);
-        var buzzerAudio = new Audio(BUZZER);
-
-        bellAudio.preload = 'auto';
-        buzzerAudio.preload = 'auto';
-
-        const QUEST = getAll();
-
-        let text = document.querySelector("#text");
-        let img = document.querySelector("#img");
-        let btnCon = document.querySelector("#btnCon");
-
-        let index = 0;
-
-        function checkAnswer(numb) {
-            let select = QUEST[index];
-            if (select.opt[numb] == select.answer) {
-                index++;
-                setQuest();
-                bellAudio.currentTime = 0;
-                bellAudio.play();
-
-            }
-            else {
-                buzzerAudio.currentTime = 0;
-                buzzerAudio.play();
-            }
-        }
-
-        function setQuest() {
-            let select = QUEST[index];
-            select.opt.sort(() => Math.random() - 0.5);
-
-            text.textContent = select.text;
-            img.src = `../img/pheonics/${select.img}.png`;
-
-            btnCon.replaceChildren();
-
-            select.opt.forEach((str, index) => {
-                let btn = document.createElement('button');
-                btn.textContent = str;
-                btnCon.appendChild(btn);
-
-                btn.addEventListener('click', () => {
-                    checkAnswer(index);
-                });
-            });
-        }
-
-        setQuest();
-
-        img.addEventListener('click', () => {
-            let select = QUEST[index];
-            speakText(select.img);
-        });
-
-        window.onload = function () {
-
-            let listCon = document.querySelector('#listCon');
-
-            LIST.forEach((obj, index) => {
-                let label = document.createElement('label');
-                let input = document.createElement('input');
-                let li = document.createElement('li');
-                label.textContent = TYPES[index]
-                input.type = "checkbox";
-                li.appendChild(label);
-                li.appendChild(input);
-                listCon.appendChild(li);
-            });
-        }
-
-    </script>
+    <script src="../js/phonicsGame.js"></script>
 </body>
 
 </html>

@@ -70,3 +70,12 @@ class Character {
     }
   }
 }
+
+
+const MAGE = new Character("Mage", 2, 2, 2, 6, 4);
+
+const HERO = new Character("Hero", 2, 2, 2, 6, 4);
+
+const FIGHTER = new Character("Fighter", 2, 2, 2, 6, 4);
+
+const SWORD = new Character("Sworsman", 2, 2, 2, 6, 4);
