@@ -200,6 +200,12 @@ const VC_EE = [
         answer: "ee"
     },
     {
+        img: "three",
+        text: "thr__",
+        opt: ["ee", "ea", "ai", "ou"],
+        answer: "ee"
+    },
+    {
         img: "queen",
         text: "qu__n",
         opt: ["ee", "ea", "oo", "ou"],
@@ -228,6 +234,12 @@ const VC_EE = [
         text: "t__th",
         opt: ["ee", "ea", "oa", "ou"],
         answer: "ee"
+    },
+    {
+        img: "wheel",
+        text: "wh__l",
+        opt: ["ee", "ea", "oa", "ou"],
+        answer: "ee"
     }
 ];
 
@@ -247,6 +259,24 @@ const VC_EA = [
     {
         img: "teacher",
         text: "t__cher",
+        opt: ["ea", "ee", "oa", "ou"],
+        answer: "ea"
+    },
+    {
+        img: "wreath",
+        text: "wr__th",
+        opt: ["ea", "ee", "oa", "ou"],
+        answer: "ea"
+    },
+    {
+        img: "earth",
+        text: "__rth",
+        opt: ["ea", "ee", "oa", "ou"],
+        answer: "ea"
+    },
+    {
+        img: "thread",
+        text: "thr__d",
         opt: ["ea", "ee", "oa", "ou"],
         answer: "ea"
     }
@@ -295,6 +325,12 @@ const VC_OO = [
     {
         img: "scooter",
         text: "sc__ter",
+        opt: ["oo", "ea", "ao", "ou"],
+        answer: "oo"
+    },
+    {
+        img: "kangaroo",
+        text: "kangar__",
         opt: ["oo", "ea", "ao", "ou"],
         answer: "oo"
     }
@@ -424,6 +460,12 @@ const VC_OU = [
         text: "sh__t",
         opt: ["oi", "ow", "oy", "ou"],
         answer: "ou"
+    },
+    {
+        img: "house",
+        text: "h__se",
+        opt: ["oi", "ow", "oy", "ou"],
+        answer: "ou"
     }
 ];
 
@@ -449,6 +491,18 @@ const VC_OW = [
     {
         img: "crown",
         text: "cr__n",
+        opt: ["ow", "ou", "ew", "aw"],
+        answer: "ow"
+    },
+    {
+        img: "flower",
+        text: "fl__er",
+        opt: ["ow", "ou", "ew", "aw"],
+        answer: "ow"
+    },
+    {
+        img: "throw",
+        text: "thr__",
         opt: ["ow", "ou", "ew", "aw"],
         answer: "ow"
     }
@@ -483,6 +537,12 @@ const RC_AR = [
     {
         img: "earth",
         text: "e__th",
+        opt: ["ar", "er", "ir", "or"],
+        answer: "ar"
+    },
+    {
+        img: "scarf",
+        text: "sc__f",
         opt: ["ar", "er", "ir", "or"],
         answer: "ar"
     }
@@ -640,6 +700,12 @@ const BOSSY_E = [
         opt: ["o e", "a e", "i e", "e e"],
         answer: "o e"
     },
+    {
+        img: "shrine",
+        text: "shr_n_",
+        opt: ["o e", "a e", "i e", "e e"],
+        answer: "i e"
+    }
 ];
 
 /*
@@ -782,6 +848,12 @@ const LB_SL = [
         text: "__ipper",
         opt: ["gl", "sl", "fl", "zl"],
         answer: "sl"
+    },
+    {
+        img: "sloth",
+        text: "__oth",
+        opt: ["gl", "sl", "fl", "zl"],
+        answer: "sl"
     }
 ];
 
@@ -813,6 +885,12 @@ const RB_BR = [
     {
         img: "umbrella",
         text: "um__ella",
+        opt: ["br", "dr", "pr", "fr"],
+        answer: "br"
+    },
+    {
+        img: "zebra",
+        text: "zeb__a",
         opt: ["br", "dr", "pr", "fr"],
         answer: "br"
     }
@@ -939,6 +1017,12 @@ const RB_TR = [
     {
         img: "tractor",
         text: "__actor",
+        opt: ["cr", "dr", "pr", "tr"],
+        answer: "tr"
+    },
+    {
+        img: "trophy",
+        text: "__ophy",
         opt: ["cr", "dr", "pr", "tr"],
         answer: "tr"
     }
@@ -1073,6 +1157,12 @@ const SB_ST = [
         text: "__ick",
         opt: ["sm", "sp", "st", "sq"],
         answer: "st"
+    },
+    {
+        img: "whistle",
+        text: "whi__le",
+        opt: ["sm", "sp", "st", "sq"],
+        answer: "st"
     }
 ];
 
@@ -1178,6 +1268,18 @@ const CD_CH = [
         text: "__icken",
         opt: ["ch", "ph", "ck", "sh"],
         answer: "ch"
+    },
+    {
+        img: "wrench",
+        text: "wren__",
+        opt: ["ch", "ph", "ck", "sh"],
+        answer: "ch"
+    },
+    {
+        img: "teacher",
+        text: "tea__er",
+        opt: ["ch", "ph", "ck", "sh"],
+        answer: "ch"
     }
 ];
 
@@ -1199,6 +1301,12 @@ const CD_SH = [
         text: "__ip",
         opt: ["sh", "ch", "ph", "gh"],
         answer: "sh"
+    },
+    {
+        img: "splash",
+        text: "spla__",
+        opt: ["sh", "ch", "ph", "gh"],
+        answer: "sh"
     }
 ];
 
@@ -1218,6 +1326,18 @@ const CD_TH = [
     {
         img: "sloth",
         text: "slo__",
+        opt: ["th", "sh", "ch", "gh"],
+        answer: "th"
+    },
+    {
+        img: "mouth",
+        text: "mou__",
+        opt: ["th", "sh", "ch", "gh"],
+        answer: "th"
+    },
+    {
+        img: "wreath",
+        text: "wrea__",
         opt: ["th", "sh", "ch", "gh"],
         answer: "th"
     }
@@ -1288,43 +1408,61 @@ const CD_WR = [ // add to others still TO DO
 
 const CD_CK = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "stick",
+        text: "sti__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "chicken",
+        text: "chi__en",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "snack",
+        text: "sna__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
+    },
+    {
+        img: "smock",
+        text: "smo__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
+    },
+    {
+        img: "black",
+        text: "bla__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
+    },
+    {
+        img: "block",
+        text: "blo__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "ck"
     }
 ];
 
 const CD_GH = [
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "laugh",
+        text: "lau__",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "gh"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "ghost",
+        text: "__ost",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "gh"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "night",
+        text: "ni__t",
+        opt: ["ck", "ch", "gh", "wh"],
+        answer: "gh"
     }
 ];
 
@@ -1337,129 +1475,152 @@ thr, shr, scr, str, spl, spr
 const TL_THR = [
     {
         img: "throw",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___ow",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "thr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "thread",
+        text: "___ead",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "thr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "three",
+        text: "___ee",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "thr"
     }
 ];
 
 const TL_SHR = [
     {
-        img: "shrink",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "shrine",
+        text: "___ine",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "shr"
+    },
+    {
+        img: "shrimp",
+        text: "___imp",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "shr"
     },
     {
         img: "shrug",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___ug",
+        opt: ["thr", "str", "shr", "spl"],
+        answer: "shr"
     }
 ];
 
-const TR_SPR = [
+const TL_SPR = [
     {
         img: "sprout",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___out",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spr"
     },
     {
         img: "spring",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___ing",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "sprinkles",
+        text: "___inkles",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spr"
     }
 ];
 
-const TR_SPL = [
+const TL_SPL = [
+    {
+        img: "splash",
+        text: "___ash",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spl"
+    },
     {
         img: "splat",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___at",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spl"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
-    },
-    {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "split",
+        text: "___it",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "spl"
     }
 ];
 
-const TR_STR = [
+const TL_STR = [
     {
-        img: "stretch",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "strawberry",
+        text: "___awberry",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "str"
     },
     {
         img: "string",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___ing",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "str"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "straw",
+        text: "___aw",
+        opt: ["spr", "str", "shr", "spl"],
+        answer: "str"
     }
 ];
 
-const TR_SCR = [
+const TL_SCR = [
     {
         img: "scrub",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        text: "___ub",
+        opt: ["spr", "scr", "shr", "spl"],
+        answer: "scr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "screen",
+        text: "___een",
+        opt: ["spr", "scr", "shr", "spl"],
+        answer: "scr"
     },
     {
-        img: "",
-        text: "",
-        opt: ["", "", ""],
-        answer: ""
+        img: "screw",
+        text: "___ew",
+        opt: ["spr", "scr", "shr", "spl"],
+        answer: "scr"
     }
 ];
 
+/*
+other
+*/
+const ING = [
+    {
+        img: "king",
+        text: "k___",
+        opt: ["ing", "ong", "ung", "ang"],
+        answer: "ing"
+    },
+    {
+        img: "ring",
+        text: "r___",
+        opt: ["ing", "ong", "ung", "ang"],
+        answer: "ing"
+    },
+    {
+        img: "spring",
+        text: "spr___",
+        opt: ["ing", "ong", "ung", "ang"],
+        answer: "ing"
+    }
+]
 
 /*
 template
@@ -1482,7 +1643,8 @@ const TYPES = [
     "S BLEND SC", "S BLEND SK", "S BLEND SM", "S BLEND SN", "S BLEND SP", "S BLEND ST", "S BLEND SW", "S BLEND SL",
     "T BLEND TW",
     "Consonant Digraphs CH", "Consonant Digraphs SH","Consonant Digraphs TH","Consonant Digraphs PH",
-    "Consonant Digraphs WH", "Consonant Digraphs WR"
+    "Consonant Digraphs WH", "Consonant Digraphs WR", "Consonant Digraphs CK", "Consonant Digraphs GH",
+    "Three Letter THR", "Three Letter SHR", "Three Letter SPR", "Three Letter SPL", "Three Letter STR", "Three Letter SCR", "ING"
 ]
 
 // list of pheonics to itterate through
@@ -1492,7 +1654,9 @@ const LIST = [
     BOSSY_E, LB_BL, LB_CL, LB_FL, LB_GL, LB_PL, LB_SL,
     RB_BR, RB_CR, RB_DR, RB_FR, RB_GR, RB_TR, RB_PR,
     SB_SC, SB_SK, SB_SM, SB_SN, SB_SP, SB_ST, SB_SW, SB_SL, TB_TW,
-    CD_CH, CD_SH, CD_TH, CD_PH, CD_WH, CD_WR
+    CD_CH, CD_SH, CD_TH, CD_PH, CD_WH, CD_WR, CD_CK, CD_GH, 
+    TL_THR, TL_SHR, TL_SPR, TL_SPL, TL_STR, TL_SCR,
+    ING
 ]
 
 const getAll = () => {
