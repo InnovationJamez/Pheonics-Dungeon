@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Builder</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="../css/worldBuilder.css">
+</head>
+
+<body>
+    <div class="root">
+        <div class="box left">
+            <div id="imgBox">
+                <img src="" alt="">
+            </div>
+            <div id="answerBox">
+
+            </div>
+            <div id="btnBox">
+
+            </div>
+        </div>
+        <div class="box right">
+            <div class="right-outer">
+                <div class="right-inner">
+                    <h1>Select Category</h1>
+                    <div class="table-con">
+                        <table id="listCon">
+                            <tr>
+                                <th>Type</th>
+                                <th>Check</th>
+                            </tr>
+                        </table>
+                    </div>
+                    <div>
+                        <label for="random">Random: </label>
+                        <input id="random" type="checkbox">
+                    </div>
+                    <button id="startBtn">Start</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="../js/puzzle.js"></script>
+    <script>
+
+        window.onload = function () {
+
+            const ALPHA = "abcdefghijklmnopqrstuvwxyz";
+            let index = 0;
+
+            let QUEST = getAll();
+
+            let answerBox = document.querySelector("#answerBox");
+
+            function setQuest(){
+                let quest = index[QUEST];
+                console.log(quest);
+                
+                quest.img.forEach(letter => {
+                    let btn = document.createElement('button');
+                    answerBox.appendChild(btn);
+                });
+
+            }
+
+            setQuest();
+
+            let listCon = document.querySelector('#listCon');
+            checkList = Array.from({ length: LIST.length }, () => false);
+
+            let random = document.querySelector('#random');
+            if (random.checked) {
+                QUEST = QUEST.sort(() => Math.random() - 0.5);
+            }
+
+            LIST.forEach((obj, index) => {
+
+                let tr = document.createElement('tr');
+                let td_label = document.createElement('td');
+                let td_input = document.createElement('td');
+
+                let input = document.createElement('input');
+                td_input.appendChild(input);
+
+
+                td_label.textContent = TYPES[index]
+                input.type = "checkbox";
+                tr.appendChild(td_label);
+                tr.appendChild(td_input);
+                listCon.appendChild(tr);
+
+                input.addEventListener('click', () => {
+                    checkList[index] = input.checked ? true : false;
+                });
+            });
+
+            startBtn.addEventListener('click', () => {
+                console.log(checkList);
+                QUEST = getSelect(checkList);
+                if (QUEST.length == 0) {
+                    QUEST = getAll();
+                }
+                if (random.checked) {
+                    QUEST = QUEST.sort(() => Math.random() - 0.5);
+                }
+                index = 0;
+            });
+        }
+
+    </script>
+</body>
+
+</html>

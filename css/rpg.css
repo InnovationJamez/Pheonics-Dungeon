@@ -1,0 +1,46 @@
+html, body, .root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+#numbSelect {
+
+}
+
+#charSelect {
+
+}
+
+#battle {
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: row;
+}
+
+.box {
+    width: 50%;
+    height: 100%;
+}
+
+.hide {
+    display: none;
+}
+
+#monBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../img/dungeon.jpg');
+}
+
+.mon-img {
+    height: 100%;
+}
